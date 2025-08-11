@@ -1,0 +1,7 @@
+This is a placeholder for the application icon.
+For a production application, you would replace this with a proper .ico file.
+
+The icon should be:
+- 256x256 pixels for best quality
+- Used in the application window and taskbar
+- Referenced in the electron-builder configuration
